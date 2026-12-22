@@ -3,5 +3,5 @@
         "@prettier/plugin-php": ">=0.26",
         "prettier": ">=3"
     },
-    "version": "1.9.2"
+    "version": "1.9.3"
 }

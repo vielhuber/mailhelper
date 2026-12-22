@@ -46,7 +46,7 @@ jobs:
                   tools: composer, phpunit
 
             - name: Composer
-              run: composer install --no-interaction
+              run: test -f composer.lock && composer install --no-interaction
 
             - name: Create config.json from secret
               run: echo "${{ secrets.CONFIG_JSON_BASE64 }}" | base64 -d > config.json
